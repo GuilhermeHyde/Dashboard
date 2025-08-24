@@ -16,7 +16,7 @@ public class Main extends Application
 		try
 		{
 			Parent root = FXMLLoader.load(getClass().getResource("views/main_scene.fxml"));
-			Scene scene = new Scene(root, 1080, 720);
+			Scene scene = new Scene(root, 1280, 720);
 			stage.setTitle("Dashboard");
 			stage.setScene(scene);
 			stage.setResizable(true);

@@ -11,15 +11,15 @@ import javafx.fxml.FXMLLoader;
 import javafx.fxml.Initializable;
 import javafx.scene.Parent;
 import javafx.scene.control.Button;
-import javafx.scene.layout.Pane;
+import javafx.scene.layout.BorderPane;
 import javafx.scene.layout.VBox;
 
 public class MainController implements Initializable
 {
 	@FXML
-	private VBox menu;
+	private BorderPane mainPane;
 	@FXML
-	private Pane mainPane;
+	private VBox menu;
 	@FXML
 	private Button kanban, financial, news, investment;
 	
@@ -38,7 +38,7 @@ public class MainController implements Initializable
 		{
 			FXMLLoader loader = new FXMLLoader(getClass().getResource("/dashboard/" + scene.getLocation()));
 			Parent root = loader.load();
-			this.mainPane.getChildren().setAll(root);
+			this.mainPane.setCenter(root);
 		}
 		catch(IOException exception)
 		{
